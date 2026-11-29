@@ -698,10 +698,12 @@ DOMAIN-SUFFIX,news.apple.com
 # Cloudflare
 DOMAIN-SUFFIX,cf-ipfs.com
 DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflarestorage.com
 DOMAIN-SUFFIX,cloudflarestream.com
 DOMAIN-SUFFIX,cloudflareworkers.com
 DOMAIN,one.one.one.one
 DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,videodelivery.net
 DOMAIN-SUFFIX,warp.plus
 DOMAIN-SUFFIX,workers.dev
@@ -751,6 +753,8 @@ DOMAIN-SUFFIX,distrowatch.com
 DOMAIN-SUFFIX,do.co
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,docker.net
+DOMAIN-SUFFIX,dockerstatic.com
 DOMAIN-SUFFIX,drizzle.team
 DOMAIN-SUFFIX,expo.dev
 DOMAIN-SUFFIX,expo.io
@@ -758,6 +762,7 @@ DOMAIN-SUFFIX,f-droid.org
 DOMAIN-SUFFIX,flutter.dev
 DOMAIN-SUFFIX,fly.dev
 DOMAIN-SUFFIX,fly.io
+DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,getcomposer.org
 DOMAIN-SUFFIX,ghostty.org
 DOMAIN-SUFFIX,git-scm.com
@@ -789,6 +794,7 @@ DOMAIN-SUFFIX,kernel.org
 DOMAIN-SUFFIX,koyeb.com
 DOMAIN-SUFFIX,linear.app
 DOMAIN-SUFFIX,linode.com
+DOMAIN-SUFFIX,lscr.io
 DOMAIN-SUFFIX,lucide.dev
 DOMAIN-SUFFIX,maven.org
 DOMAIN-SUFFIX,neon.tech
@@ -805,6 +811,7 @@ DOMAIN-SUFFIX,ovh.com
 DOMAIN-SUFFIX,ovhcloud.com
 DOMAIN-SUFFIX,packagecontrol.io
 DOMAIN-SUFFIX,packagist.org
+DOMAIN-SUFFIX,pkg.dev
 DOMAIN-SUFFIX,planetscale.com
 DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,postman.com

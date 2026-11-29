@@ -698,10 +698,12 @@ host-suffix, news.apple.com, proxy
 # Cloudflare
 host-suffix, cf-ipfs.com, proxy
 host-suffix, cloudflare.com, proxy
+host-suffix, cloudflarestorage.com, proxy
 host-suffix, cloudflarestream.com, proxy
 host-suffix, cloudflareworkers.com, proxy
 host, one.one.one.one, proxy
 host-suffix, pages.dev, proxy
+host-suffix, r2.dev, proxy
 host-suffix, videodelivery.net, proxy
 host-suffix, warp.plus, proxy
 host-suffix, workers.dev, proxy
@@ -751,6 +753,8 @@ host-suffix, distrowatch.com, proxy
 host-suffix, do.co, proxy
 host-suffix, docker.com, proxy
 host-suffix, docker.io, proxy
+host-suffix, docker.net, proxy
+host-suffix, dockerstatic.com, proxy
 host-suffix, drizzle.team, proxy
 host-suffix, expo.dev, proxy
 host-suffix, expo.io, proxy
@@ -758,6 +762,7 @@ host-suffix, f-droid.org, proxy
 host-suffix, flutter.dev, proxy
 host-suffix, fly.dev, proxy
 host-suffix, fly.io, proxy
+host-suffix, gcr.io, proxy
 host-suffix, getcomposer.org, proxy
 host-suffix, ghostty.org, proxy
 host-suffix, git-scm.com, proxy
@@ -789,6 +794,7 @@ host-suffix, kernel.org, proxy
 host-suffix, koyeb.com, proxy
 host-suffix, linear.app, proxy
 host-suffix, linode.com, proxy
+host-suffix, lscr.io, proxy
 host-suffix, lucide.dev, proxy
 host-suffix, maven.org, proxy
 host-suffix, neon.tech, proxy
@@ -805,6 +811,7 @@ host-suffix, ovh.com, proxy
 host-suffix, ovhcloud.com, proxy
 host-suffix, packagecontrol.io, proxy
 host-suffix, packagist.org, proxy
+host-suffix, pkg.dev, proxy
 host-suffix, planetscale.com, proxy
 host-suffix, posthog.com, proxy
 host-suffix, postman.com, proxy

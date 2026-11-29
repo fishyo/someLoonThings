@@ -6,10 +6,12 @@ news.apple.com
 # Cloudflare
 cf-ipfs.com
 cloudflare.com
+cloudflarestorage.com
 cloudflarestream.com
 cloudflareworkers.com
 exact: one.one.one.one
 pages.dev
+r2.dev
 videodelivery.net
 warp.plus
 workers.dev
@@ -59,6 +61,8 @@ distrowatch.com
 do.co
 docker.com
 docker.io
+docker.net
+dockerstatic.com
 drizzle.team
 expo.dev
 expo.io
@@ -66,6 +70,7 @@ f-droid.org
 flutter.dev
 fly.dev
 fly.io
+gcr.io
 getcomposer.org
 ghostty.org
 git-scm.com
@@ -97,6 +102,7 @@ kernel.org
 koyeb.com
 linear.app
 linode.com
+lscr.io
 lucide.dev
 maven.org
 neon.tech
@@ -113,6 +119,7 @@ ovh.com
 ovhcloud.com
 packagecontrol.io
 packagist.org
+pkg.dev
 planetscale.com
 posthog.com
 postman.com
