@@ -320,13 +320,13 @@ function createQXContext(customReq = {}, initialPrefs = {}) {
   };
 }
 
-const scriptsToVerify = [
-  'script/bandwagon/bwg.js',
-  'script/racknerd/racknerd.js',
-  'script/9bot/9botsign.js',
-  'script/9bot/9bot_cookie.js',
-  'script/cloudflare/cloudflare.js',
-];
+const scriptDir = path.join(root, 'script');
+const scriptsToVerify = findFilesRecursive(scriptDir, '.js')
+  .map(fullPath => path.relative(root, fullPath).replace(/\\/g, '/'));
+
+if (scriptsToVerify.length === 0) {
+  logWarn('script/ 目录下未发现任何 .js 脚本文件');
+}
 
 const mockReq = {
   url: 'https://cn-cbu-gateway.ninebot.com/portal/api/user-sign/v2/sign',
@@ -367,6 +367,114 @@ for (const rel of scriptsToVerify) {
   } catch (err) {
     logFail(`${rel}: Quantumult X 沙盒异常`, err.message);
   }
+}
+
+// ==========================================
+// 6. English-only comment validation (AGENTS.md §4)
+// ==========================================
+console.log('\n--- 6. 验证注释纯英文规范 (无中文注释) ---');
+const CJK_REGEX = /[\u4e00-\u9fff]/;
+
+function scanHashCommentFiles(files) {
+  let violations = 0;
+  for (const fullPath of files) {
+    const relFile = path.relative(root, fullPath).replace(/\\/g, '/');
+    const lines = fs.readFileSync(fullPath, 'utf8').split('\n');
+    lines.forEach((rawLine, idx) => {
+      const trimmed = rawLine.trim();
+      let commentPart = '';
+      if (trimmed.startsWith('#') || trimmed.startsWith(';')) {
+        commentPart = trimmed;
+      } else {
+        const hashIdx = rawLine.indexOf('#');
+        if (hashIdx !== -1) commentPart = rawLine.slice(hashIdx);
+      }
+      if (commentPart && CJK_REGEX.test(commentPart)) {
+        logFail(`${relFile} (第 ${idx + 1} 行): 注释包含中文字符，违反纯英文注释规范`, commentPart.slice(0, 80));
+        violations++;
+      }
+    });
+  }
+  return violations;
+}
+
+function scanJsCommentFiles(files) {
+  let violations = 0;
+  for (const fullPath of files) {
+    const relFile = path.relative(root, fullPath).replace(/\\/g, '/');
+    const code = fs.readFileSync(fullPath, 'utf8');
+    let line = 1;
+    let i = 0;
+    const n = code.length;
+    while (i < n) {
+      const ch = code[i];
+      const next = code[i + 1];
+      if (ch === '\n') {
+        line++;
+        i++;
+        continue;
+      }
+      if (ch === '"' || ch === "'" || ch === '`') {
+        const quote = ch;
+        i++;
+        while (i < n && code[i] !== quote) {
+          if (code[i] === '\\') {
+            if (code[i + 1] === '\n') line++;
+            i += 2;
+            continue;
+          }
+          if (code[i] === '\n') line++;
+          i++;
+        }
+        i++;
+        continue;
+      }
+      if (ch === '/' && next === '/') {
+        const start = i;
+        const startLine = line;
+        while (i < n && code[i] !== '\n') i++;
+        const comment = code.slice(start, i);
+        if (CJK_REGEX.test(comment)) {
+          logFail(`${relFile} (第 ${startLine} 行): JS 注释包含中文字符，违反纯英文注释规范`, comment.slice(0, 80));
+          violations++;
+        }
+        continue;
+      }
+      if (ch === '/' && next === '*') {
+        const start = i;
+        const startLine = line;
+        i += 2;
+        while (i < n && !(code[i] === '*' && code[i + 1] === '/')) {
+          if (code[i] === '\n') line++;
+          i++;
+        }
+        i += 2;
+        const comment = code.slice(start, i);
+        if (CJK_REGEX.test(comment)) {
+          logFail(`${relFile} (第 ${startLine} 行): JS 块注释包含中文字符，违反纯英文注释规范`, comment.replace(/\s+/g, ' ').slice(0, 80));
+          violations++;
+        }
+        continue;
+      }
+      i++;
+    }
+  }
+  return violations;
+}
+
+const rulesDir = path.join(root, 'rules');
+const hashCommentTargets = [
+  ...findFilesRecursive(rulesDir, '.txt'),
+  ...findFilesRecursive(loonDir, '.lsr'),
+  ...findFilesRecursive(path.join(qxDir, 'rules'), '.list'),
+  ...findFilesRecursive(mihomoDir, '.yaml'),
+  ...findFilesRecursive(mihomoDir, '.yml'),
+];
+const jsCommentTargets = findFilesRecursive(scriptDir, '.js');
+
+const commentViolations = scanHashCommentFiles(hashCommentTargets) + scanJsCommentFiles(jsCommentTargets);
+if (commentViolations === 0) {
+  logPass(`纯英文注释规范校验通过 (共扫描 ${hashCommentTargets.length + jsCommentTargets.length} 个文件)`);
 }
 
 console.log('\n----------------------------------------');

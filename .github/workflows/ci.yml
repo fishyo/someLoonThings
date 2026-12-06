@@ -22,6 +22,11 @@ jobs:
       - name: Run Platform Contract & Syntax Verification
         run: node .github/scripts/validate.js
 
+      - name: Verify Compiled Rulesets Are Up-to-Date
+        run: |
+          node .github/scripts/build-rules.js
+          git diff --exit-code loon/ quanX/rules/ mihomo/
+
   security:
     name: Security & Secret Scan (Gitleaks)
     runs-on: ubuntu-latest
