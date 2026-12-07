@@ -14,7 +14,6 @@ host-suffix, github.dev, proxy
 host-suffix, github.io, proxy
 host-suffix, githubapp.com, proxy
 host-suffix, githubassets.com, proxy
-host-suffix, githubcopilot.com, proxy
 host-suffix, githubhackathon.com, proxy
 host-suffix, githubnext.com, proxy
 host-suffix, githubpreview.dev, proxy
@@ -73,14 +72,12 @@ host-suffix, msocdn.com, proxy
 host-suffix, office.com, proxy
 host-suffix, office.net, proxy
 host-suffix, office365.com, proxy
-host-suffix, officeapps.live.com, proxy
 host-suffix, onenote.com, proxy
 host-suffix, onenote.net, proxy
 host-suffix, outlook.com, proxy
 host-suffix, sfbassets.com, proxy
 host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
-host-suffix, sydneystorageextension.blob.core.windows.net, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, vsassets.io, proxy
 host-suffix, windows.com, proxy
@@ -108,3 +105,8 @@ host-suffix, skydrive.wns.windows.com, proxy
 host-suffix, spoprod-a.akamaihd.net, proxy
 host-suffix, storage.live.com, proxy
 host-suffix, storage.msn.com, proxy
+
+# General
+host-suffix, githubcopilot.com, proxy
+host-suffix, officeapps.live.com, proxy
+host-suffix, sydneystorageextension.blob.core.windows.net, proxy

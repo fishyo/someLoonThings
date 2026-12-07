@@ -14,7 +14,6 @@ host-suffix, github.dev, proxy
 host-suffix, github.io, proxy
 host-suffix, githubapp.com, proxy
 host-suffix, githubassets.com, proxy
-host-suffix, githubcopilot.com, proxy
 host-suffix, githubhackathon.com, proxy
 host-suffix, githubnext.com, proxy
 host-suffix, githubpreview.dev, proxy

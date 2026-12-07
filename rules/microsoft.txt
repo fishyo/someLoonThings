@@ -11,7 +11,6 @@ github.dev
 github.io
 githubapp.com
 githubassets.com
-githubcopilot.com
 githubhackathon.com
 githubnext.com
 githubpreview.dev
@@ -70,14 +69,12 @@ msocdn.com
 office.com
 office.net
 office365.com
-officeapps.live.com
 onenote.com
 onenote.net
 outlook.com
 sfbassets.com
 skype.com
 skypeassets.com
-sydneystorageextension.blob.core.windows.net
 visualstudio.com
 vsassets.io
 windows.com
@@ -105,3 +102,8 @@ skydrive.wns.windows.com
 spoprod-a.akamaihd.net
 storage.live.com
 storage.msn.com
+
+# General
+githubcopilot.com
+officeapps.live.com
+sydneystorageextension.blob.core.windows.net

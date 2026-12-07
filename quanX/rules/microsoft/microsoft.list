@@ -43,14 +43,12 @@ host-suffix, msocdn.com, proxy
 host-suffix, office.com, proxy
 host-suffix, office.net, proxy
 host-suffix, office365.com, proxy
-host-suffix, officeapps.live.com, proxy
 host-suffix, onenote.com, proxy
 host-suffix, onenote.net, proxy
 host-suffix, outlook.com, proxy
 host-suffix, sfbassets.com, proxy
 host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
-host-suffix, sydneystorageextension.blob.core.windows.net, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, vsassets.io, proxy
 host-suffix, windows.com, proxy

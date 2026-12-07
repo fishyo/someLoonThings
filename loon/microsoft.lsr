@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,githubhackathon.com
 DOMAIN-SUFFIX,githubnext.com
 DOMAIN-SUFFIX,githubpreview.dev
@@ -73,14 +72,12 @@ DOMAIN-SUFFIX,msocdn.com
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
-DOMAIN-SUFFIX,officeapps.live.com
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,sfbassets.com
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,skypeassets.com
-DOMAIN-SUFFIX,sydneystorageextension.blob.core.windows.net
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vsassets.io
 DOMAIN-SUFFIX,windows.com
@@ -108,3 +105,8 @@ DOMAIN-SUFFIX,skydrive.wns.windows.com
 DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,storage.live.com
 DOMAIN-SUFFIX,storage.msn.com
+
+# General
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,sydneystorageextension.blob.core.windows.net
