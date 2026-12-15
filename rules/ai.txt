@@ -139,6 +139,8 @@ langchain.com
 lovable.dev
 manus.im
 meta.ai
+metaaiusercontent.com
+muse.ai
 ollama.com
 onorca.dev
 opencode.ai

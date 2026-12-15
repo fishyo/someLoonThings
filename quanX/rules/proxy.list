@@ -142,6 +142,8 @@ host-suffix, langchain.com, proxy
 host-suffix, lovable.dev, proxy
 host-suffix, manus.im, proxy
 host-suffix, meta.ai, proxy
+host-suffix, metaaiusercontent.com, proxy
+host-suffix, muse.ai, proxy
 host-suffix, ollama.com, proxy
 host-suffix, onorca.dev, proxy
 host-suffix, opencode.ai, proxy
