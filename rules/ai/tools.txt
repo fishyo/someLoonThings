@@ -39,3 +39,4 @@ open.bot
 mausbot.com
 openbot.run
 composio.dev
+metaaivm.com
