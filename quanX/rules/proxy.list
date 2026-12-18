@@ -165,6 +165,7 @@ host-suffix, openbot.run, proxy
 host-suffix, composio.dev, proxy
 host-suffix, metaaivm.com, proxy
 host-suffix, pibot.space, proxy
+host-suffix, agentes.chat, proxy
 
 # General
 host-suffix, battle.net, proxy
