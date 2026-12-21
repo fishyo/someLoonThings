@@ -17,3 +17,6 @@ DOMAIN-SUFFIX,apple-dns.net
 
 # App Store links
 DOMAIN-SUFFIX,appsto.re
+
+# Private Relay (avoid double-hop via cloudflare.com)
+DOMAIN-SUFFIX,apple-relay.cloudflare.com

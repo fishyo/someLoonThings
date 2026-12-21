@@ -17,3 +17,6 @@ host-suffix, apple-dns.net, direct
 
 # App Store links
 host-suffix, appsto.re, direct
+
+# Private Relay (avoid double-hop via cloudflare.com)
+host-suffix, apple-relay.cloudflare.com, direct
