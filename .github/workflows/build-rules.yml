@@ -31,6 +31,9 @@ jobs:
       - name: Compile Rulesets
         run: node .github/scripts/build-rules.js
 
+      - name: Validate Compiled Rulesets
+        run: node .github/scripts/validate.js
+
       - name: Commit and Push Compiled Rules
         run: |
           git config --local user.name "github-actions[bot]"

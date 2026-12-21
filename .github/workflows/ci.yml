@@ -23,6 +23,7 @@ jobs:
         run: node .github/scripts/validate.js
 
       - name: Verify Compiled Rulesets Are Up-to-Date
+        if: github.event_name == 'pull_request'
         run: |
           node .github/scripts/build-rules.js
           git diff --exit-code loon/ quanX/rules/ mihomo/
