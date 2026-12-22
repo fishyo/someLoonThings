@@ -1,7 +1,7 @@
 # Apple Region-Locked Services (unavailable in mainland China, need proxy)
-tv.apple.com
 apple.news
 news.apple.com
+tv.apple.com
 
 # Cloudflare
 cf-ipfs.com
@@ -53,6 +53,7 @@ continue.dev
 convex.dev
 crates.io
 datadoghq.com
+dedirock.com
 deno.com
 deno.land
 digitalocean.com
@@ -79,8 +80,6 @@ gitkraken.com
 gitlab.com
 gitlab.io
 gitpod.io
-glitch.com
-glitch.me
 go.dev
 golang.org
 gradle.org
@@ -128,6 +127,7 @@ pub.dev
 pypi.org
 pythonhosted.org
 quay.io
+racknerd.com
 radix-ui.com
 railway.app
 raycast.com
@@ -187,6 +187,7 @@ dmcdn.net
 donmai.us
 fanart.tv
 fanbox.cc
+fantia.jp
 gelbooru.com
 imdb.com
 imgur.com
@@ -200,6 +201,7 @@ myanimelist.net
 nyaa.net
 nyaa.si
 odysee.com
+olevod.com
 opensubtitles.com
 opensubtitles.org
 pixiv.me
@@ -209,7 +211,6 @@ pximg.net
 rottentomatoes.com
 rumble.com
 subhd.me
-subscene.com
 syosetu.com
 themoviedb.org
 thetvdb.com
@@ -234,7 +235,6 @@ coinmarketcap.com
 cointelegraph.com
 dexscreener.com
 dextools.io
-dupay.one
 ebay.com
 ebayimg.com
 etherscan.io
@@ -253,6 +253,8 @@ oklink.com
 okx.com
 onekey.so
 paddle.com
+paypal.com
+paypalobjects.com
 phantom.app
 polar.sh
 pump.fun
@@ -267,6 +269,7 @@ stripe.network
 tradingview.com
 tronscan.org
 uniswap.org
+wise.com
 
 # Google
 1e100.net
@@ -279,7 +282,6 @@ firebase.com
 firebaseio.com
 g.co
 gmail.com
-goo.gl
 google.co.jp
 google.co.uk
 google.com
@@ -325,7 +327,6 @@ cdn77.net
 cloudfront.net
 crisp.chat
 cutt.ly
-deepl.com
 dnsleaktest.com
 edgecastcdn.net
 fastly.net
@@ -350,12 +351,9 @@ is.gd
 jsdelivr.net
 link.com
 namesilo.com
-nsloon.com
 nxtrace.org
 ow.ly
 pastebin.com
-paypal.com
-paypalobjects.com
 pixeldrain.com
 porkbun.com
 rebrand.ly
@@ -364,7 +362,7 @@ rentry.co
 rentry.org
 rsshub.app
 sentry-cdn.com
-speedtest.net
+spaceship.com
 statically.io
 stripecdn.com
 surge.run
@@ -373,14 +371,9 @@ typekit.net
 unpkg.com
 unsplash.com
 whatismyipaddress.com
-wise.com
 
 # Mozilla
 bugzilla.org
-firefox.com
-firefox.com.cn
-firefoxusercontent.com
-getpocket.com
 keyword: firefox
 moz.dev
 mozaws.net
@@ -394,7 +387,6 @@ mozillavpn.com
 mozillians.org
 mozphab.dev
 mzl.la
-pocket.com
 thunderbird.net
 
 # News
@@ -407,8 +399,6 @@ annas-archive.se
 apnews.com
 arstechnica.com
 arxiv.org
-bbc.com
-bbci.co.uk
 bloomberg.com
 cfr.org
 chinatimes.com
@@ -418,7 +408,6 @@ cnn.com
 dw-world.de
 dw.com
 dw.de
-dwnews.net
 economist.com
 engadget.com
 forbes.com
@@ -498,13 +487,13 @@ canva.com
 clickup.com
 coda.io
 craft.do
+deepl.com
 dropbox.com
 dropboxapi.com
 dropboxstatic.com
 dropboxusercontent.com
 evernote.com
 excalidraw.com
-fantia.jp
 feedly.com
 feedly.net
 feedlycdn.com
@@ -552,6 +541,21 @@ whimsical.com
 zoom.com
 zoom.us
 
+# Proxy Tools
+clashverge.dev
+hysteria.network
+kelee.one
+metacubex.one
+nsloon.app
+nsloon.com
+quantumult.app
+sagernet.org
+shadowsocks.org
+sidestore.io
+sing-box.net
+v2fly.org
+v2ray.com
+
 # Search
 ddg.gg
 duck.com
@@ -577,50 +581,38 @@ yandex.ru
 abuseipdb.com
 adguard-dns.io
 adguard.com
-adrules.top
 bitwarden.com
 bitwarden.net
 brave-software.com
 brave.com
 censys.io
-clashverge.dev
 cock.li
 controld.com
 dashlane.com
 ente.io
 expressvpn.com
 haveibeenpwned.com
-hysteria.network
 keepassxc.org
 lastpass.com
 mailbox.org
-metacubex.one
 mullvad.net
 netbird.io
 nextdns.io
 nordvpn.com
-nsloon.app
 proton.me
 protonmail.com
 protonstatus.com
 protonvpn.com
 quad9.net
-quantumult.app
-racknerd.com
 riseup.net
-sagernet.org
-shadowsocks.org
 shodan.io
 simplelogin.io
-sing-box.net
 surfshark.com
 tailscale.com
 torproject.org
 tuta.com
 tutanota.com
 urlscan.io
-v2fly.org
-v2ray.com
 virustotal.com
 wireguard.com
 yubico.com
@@ -645,7 +637,6 @@ joinclubhouse.com
 kakao.com
 kakaocdn.net
 kakaotalk.com
-keyword: blogimg
 keyword: ldblog
 keyword: livedoor
 line-apps.com
@@ -689,20 +680,15 @@ hitomi.la
 javbus.com
 javdb.com
 javlibrary.com
-kelee.one
 keyword: missav
 keyword: thepiratebay
 nhentai.net
-olevod.com
 onlyfans.com
 phncdn.com
 phprcdn.com
 pornhub.com
 pornhubpremium.com
-spaceship.com
 surrit.com
 t66y.com
 xnxx.com
 xvideos.com
-sidestore.io
-dedirock.com
