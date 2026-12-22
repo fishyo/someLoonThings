@@ -694,9 +694,9 @@ payload:
   - DOMAIN-SUFFIX,ytimg.com
 
   # Apple Region-Locked Services (unavailable in mainland China, need proxy)
-  - DOMAIN-SUFFIX,tv.apple.com
   - DOMAIN-SUFFIX,apple.news
   - DOMAIN-SUFFIX,news.apple.com
+  - DOMAIN-SUFFIX,tv.apple.com
 
   # Cloudflare
   - DOMAIN-SUFFIX,cf-ipfs.com
@@ -748,6 +748,7 @@ payload:
   - DOMAIN-SUFFIX,convex.dev
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,datadoghq.com
+  - DOMAIN-SUFFIX,dedirock.com
   - DOMAIN-SUFFIX,deno.com
   - DOMAIN-SUFFIX,deno.land
   - DOMAIN-SUFFIX,digitalocean.com
@@ -774,8 +775,6 @@ payload:
   - DOMAIN-SUFFIX,gitlab.com
   - DOMAIN-SUFFIX,gitlab.io
   - DOMAIN-SUFFIX,gitpod.io
-  - DOMAIN-SUFFIX,glitch.com
-  - DOMAIN-SUFFIX,glitch.me
   - DOMAIN-SUFFIX,go.dev
   - DOMAIN-SUFFIX,golang.org
   - DOMAIN-SUFFIX,gradle.org
@@ -823,6 +822,7 @@ payload:
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,pythonhosted.org
   - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,racknerd.com
   - DOMAIN-SUFFIX,radix-ui.com
   - DOMAIN-SUFFIX,railway.app
   - DOMAIN-SUFFIX,raycast.com
@@ -882,6 +882,7 @@ payload:
   - DOMAIN-SUFFIX,donmai.us
   - DOMAIN-SUFFIX,fanart.tv
   - DOMAIN-SUFFIX,fanbox.cc
+  - DOMAIN-SUFFIX,fantia.jp
   - DOMAIN-SUFFIX,gelbooru.com
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,imgur.com
@@ -895,6 +896,7 @@ payload:
   - DOMAIN-SUFFIX,nyaa.net
   - DOMAIN-SUFFIX,nyaa.si
   - DOMAIN-SUFFIX,odysee.com
+  - DOMAIN-SUFFIX,olevod.com
   - DOMAIN-SUFFIX,opensubtitles.com
   - DOMAIN-SUFFIX,opensubtitles.org
   - DOMAIN-SUFFIX,pixiv.me
@@ -904,7 +906,6 @@ payload:
   - DOMAIN-SUFFIX,rottentomatoes.com
   - DOMAIN-SUFFIX,rumble.com
   - DOMAIN-SUFFIX,subhd.me
-  - DOMAIN-SUFFIX,subscene.com
   - DOMAIN-SUFFIX,syosetu.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thetvdb.com
@@ -929,7 +930,6 @@ payload:
   - DOMAIN-SUFFIX,cointelegraph.com
   - DOMAIN-SUFFIX,dexscreener.com
   - DOMAIN-SUFFIX,dextools.io
-  - DOMAIN-SUFFIX,dupay.one
   - DOMAIN-SUFFIX,ebay.com
   - DOMAIN-SUFFIX,ebayimg.com
   - DOMAIN-SUFFIX,etherscan.io
@@ -948,6 +948,8 @@ payload:
   - DOMAIN-SUFFIX,okx.com
   - DOMAIN-SUFFIX,onekey.so
   - DOMAIN-SUFFIX,paddle.com
+  - DOMAIN-SUFFIX,paypal.com
+  - DOMAIN-SUFFIX,paypalobjects.com
   - DOMAIN-SUFFIX,phantom.app
   - DOMAIN-SUFFIX,polar.sh
   - DOMAIN-SUFFIX,pump.fun
@@ -962,6 +964,7 @@ payload:
   - DOMAIN-SUFFIX,tradingview.com
   - DOMAIN-SUFFIX,tronscan.org
   - DOMAIN-SUFFIX,uniswap.org
+  - DOMAIN-SUFFIX,wise.com
 
   # Google
   - DOMAIN-SUFFIX,1e100.net
@@ -974,7 +977,6 @@ payload:
   - DOMAIN-SUFFIX,firebaseio.com
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,gmail.com
-  - DOMAIN-SUFFIX,goo.gl
   - DOMAIN-SUFFIX,google.co.jp
   - DOMAIN-SUFFIX,google.co.uk
   - DOMAIN-SUFFIX,google.com
@@ -1020,7 +1022,6 @@ payload:
   - DOMAIN-SUFFIX,cloudfront.net
   - DOMAIN-SUFFIX,crisp.chat
   - DOMAIN-SUFFIX,cutt.ly
-  - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,dnsleaktest.com
   - DOMAIN-SUFFIX,edgecastcdn.net
   - DOMAIN-SUFFIX,fastly.net
@@ -1045,12 +1046,9 @@ payload:
   - DOMAIN-SUFFIX,jsdelivr.net
   - DOMAIN-SUFFIX,link.com
   - DOMAIN-SUFFIX,namesilo.com
-  - DOMAIN-SUFFIX,nsloon.com
   - DOMAIN-SUFFIX,nxtrace.org
   - DOMAIN-SUFFIX,ow.ly
   - DOMAIN-SUFFIX,pastebin.com
-  - DOMAIN-SUFFIX,paypal.com
-  - DOMAIN-SUFFIX,paypalobjects.com
   - DOMAIN-SUFFIX,pixeldrain.com
   - DOMAIN-SUFFIX,porkbun.com
   - DOMAIN-SUFFIX,rebrand.ly
@@ -1059,7 +1057,7 @@ payload:
   - DOMAIN-SUFFIX,rentry.org
   - DOMAIN-SUFFIX,rsshub.app
   - DOMAIN-SUFFIX,sentry-cdn.com
-  - DOMAIN-SUFFIX,speedtest.net
+  - DOMAIN-SUFFIX,spaceship.com
   - DOMAIN-SUFFIX,statically.io
   - DOMAIN-SUFFIX,stripecdn.com
   - DOMAIN-SUFFIX,surge.run
@@ -1068,14 +1066,9 @@ payload:
   - DOMAIN-SUFFIX,unpkg.com
   - DOMAIN-SUFFIX,unsplash.com
   - DOMAIN-SUFFIX,whatismyipaddress.com
-  - DOMAIN-SUFFIX,wise.com
 
   # Mozilla
   - DOMAIN-SUFFIX,bugzilla.org
-  - DOMAIN-SUFFIX,firefox.com
-  - DOMAIN-SUFFIX,firefox.com.cn
-  - DOMAIN-SUFFIX,firefoxusercontent.com
-  - DOMAIN-SUFFIX,getpocket.com
   - DOMAIN-KEYWORD,firefox
   - DOMAIN-SUFFIX,moz.dev
   - DOMAIN-SUFFIX,mozaws.net
@@ -1089,7 +1082,6 @@ payload:
   - DOMAIN-SUFFIX,mozillians.org
   - DOMAIN-SUFFIX,mozphab.dev
   - DOMAIN-SUFFIX,mzl.la
-  - DOMAIN-SUFFIX,pocket.com
   - DOMAIN-SUFFIX,thunderbird.net
 
   # News
@@ -1102,8 +1094,6 @@ payload:
   - DOMAIN-SUFFIX,apnews.com
   - DOMAIN-SUFFIX,arstechnica.com
   - DOMAIN-SUFFIX,arxiv.org
-  - DOMAIN-SUFFIX,bbc.com
-  - DOMAIN-SUFFIX,bbci.co.uk
   - DOMAIN-SUFFIX,bloomberg.com
   - DOMAIN-SUFFIX,cfr.org
   - DOMAIN-SUFFIX,chinatimes.com
@@ -1113,7 +1103,6 @@ payload:
   - DOMAIN-SUFFIX,dw-world.de
   - DOMAIN-SUFFIX,dw.com
   - DOMAIN-SUFFIX,dw.de
-  - DOMAIN-SUFFIX,dwnews.net
   - DOMAIN-SUFFIX,economist.com
   - DOMAIN-SUFFIX,engadget.com
   - DOMAIN-SUFFIX,forbes.com
@@ -1193,13 +1182,13 @@ payload:
   - DOMAIN-SUFFIX,clickup.com
   - DOMAIN-SUFFIX,coda.io
   - DOMAIN-SUFFIX,craft.do
+  - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,dropbox.com
   - DOMAIN-SUFFIX,dropboxapi.com
   - DOMAIN-SUFFIX,dropboxstatic.com
   - DOMAIN-SUFFIX,dropboxusercontent.com
   - DOMAIN-SUFFIX,evernote.com
   - DOMAIN-SUFFIX,excalidraw.com
-  - DOMAIN-SUFFIX,fantia.jp
   - DOMAIN-SUFFIX,feedly.com
   - DOMAIN-SUFFIX,feedly.net
   - DOMAIN-SUFFIX,feedlycdn.com
@@ -1247,6 +1236,21 @@ payload:
   - DOMAIN-SUFFIX,zoom.com
   - DOMAIN-SUFFIX,zoom.us
 
+  # Proxy Tools
+  - DOMAIN-SUFFIX,clashverge.dev
+  - DOMAIN-SUFFIX,hysteria.network
+  - DOMAIN-SUFFIX,kelee.one
+  - DOMAIN-SUFFIX,metacubex.one
+  - DOMAIN-SUFFIX,nsloon.app
+  - DOMAIN-SUFFIX,nsloon.com
+  - DOMAIN-SUFFIX,quantumult.app
+  - DOMAIN-SUFFIX,sagernet.org
+  - DOMAIN-SUFFIX,shadowsocks.org
+  - DOMAIN-SUFFIX,sidestore.io
+  - DOMAIN-SUFFIX,sing-box.net
+  - DOMAIN-SUFFIX,v2fly.org
+  - DOMAIN-SUFFIX,v2ray.com
+
   # Search
   - DOMAIN-SUFFIX,ddg.gg
   - DOMAIN-SUFFIX,duck.com
@@ -1272,50 +1276,38 @@ payload:
   - DOMAIN-SUFFIX,abuseipdb.com
   - DOMAIN-SUFFIX,adguard-dns.io
   - DOMAIN-SUFFIX,adguard.com
-  - DOMAIN-SUFFIX,adrules.top
   - DOMAIN-SUFFIX,bitwarden.com
   - DOMAIN-SUFFIX,bitwarden.net
   - DOMAIN-SUFFIX,brave-software.com
   - DOMAIN-SUFFIX,brave.com
   - DOMAIN-SUFFIX,censys.io
-  - DOMAIN-SUFFIX,clashverge.dev
   - DOMAIN-SUFFIX,cock.li
   - DOMAIN-SUFFIX,controld.com
   - DOMAIN-SUFFIX,dashlane.com
   - DOMAIN-SUFFIX,ente.io
   - DOMAIN-SUFFIX,expressvpn.com
   - DOMAIN-SUFFIX,haveibeenpwned.com
-  - DOMAIN-SUFFIX,hysteria.network
   - DOMAIN-SUFFIX,keepassxc.org
   - DOMAIN-SUFFIX,lastpass.com
   - DOMAIN-SUFFIX,mailbox.org
-  - DOMAIN-SUFFIX,metacubex.one
   - DOMAIN-SUFFIX,mullvad.net
   - DOMAIN-SUFFIX,netbird.io
   - DOMAIN-SUFFIX,nextdns.io
   - DOMAIN-SUFFIX,nordvpn.com
-  - DOMAIN-SUFFIX,nsloon.app
   - DOMAIN-SUFFIX,proton.me
   - DOMAIN-SUFFIX,protonmail.com
   - DOMAIN-SUFFIX,protonstatus.com
   - DOMAIN-SUFFIX,protonvpn.com
   - DOMAIN-SUFFIX,quad9.net
-  - DOMAIN-SUFFIX,quantumult.app
-  - DOMAIN-SUFFIX,racknerd.com
   - DOMAIN-SUFFIX,riseup.net
-  - DOMAIN-SUFFIX,sagernet.org
-  - DOMAIN-SUFFIX,shadowsocks.org
   - DOMAIN-SUFFIX,shodan.io
   - DOMAIN-SUFFIX,simplelogin.io
-  - DOMAIN-SUFFIX,sing-box.net
   - DOMAIN-SUFFIX,surfshark.com
   - DOMAIN-SUFFIX,tailscale.com
   - DOMAIN-SUFFIX,torproject.org
   - DOMAIN-SUFFIX,tuta.com
   - DOMAIN-SUFFIX,tutanota.com
   - DOMAIN-SUFFIX,urlscan.io
-  - DOMAIN-SUFFIX,v2fly.org
-  - DOMAIN-SUFFIX,v2ray.com
   - DOMAIN-SUFFIX,virustotal.com
   - DOMAIN-SUFFIX,wireguard.com
   - DOMAIN-SUFFIX,yubico.com
@@ -1340,7 +1332,6 @@ payload:
   - DOMAIN-SUFFIX,kakao.com
   - DOMAIN-SUFFIX,kakaocdn.net
   - DOMAIN-SUFFIX,kakaotalk.com
-  - DOMAIN-KEYWORD,blogimg
   - DOMAIN-KEYWORD,ldblog
   - DOMAIN-KEYWORD,livedoor
   - DOMAIN-SUFFIX,line-apps.com
@@ -1384,23 +1375,18 @@ payload:
   - DOMAIN-SUFFIX,javbus.com
   - DOMAIN-SUFFIX,javdb.com
   - DOMAIN-SUFFIX,javlibrary.com
-  - DOMAIN-SUFFIX,kelee.one
   - DOMAIN-KEYWORD,missav
   - DOMAIN-KEYWORD,thepiratebay
   - DOMAIN-SUFFIX,nhentai.net
-  - DOMAIN-SUFFIX,olevod.com
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,phncdn.com
   - DOMAIN-SUFFIX,phprcdn.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,pornhubpremium.com
-  - DOMAIN-SUFFIX,spaceship.com
   - DOMAIN-SUFFIX,surrit.com
   - DOMAIN-SUFFIX,t66y.com
   - DOMAIN-SUFFIX,xnxx.com
   - DOMAIN-SUFFIX,xvideos.com
-  - DOMAIN-SUFFIX,sidestore.io
-  - DOMAIN-SUFFIX,dedirock.com
 
 
   # Microsoft - General
@@ -1413,6 +1399,8 @@ payload:
 
   # Streaming - General
   - DOMAIN-SUFFIX,bbc.co.uk
+  - DOMAIN-SUFFIX,bbc.com
+  - DOMAIN-SUFFIX,bbci.co.uk
   - DOMAIN-SUFFIX,bbcmedia.co.uk
   - DOMAIN-SUFFIX,bbc.in
   - DOMAIN-SUFFIX,bbcfmt.s.llnwi.net

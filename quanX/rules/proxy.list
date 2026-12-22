@@ -693,9 +693,9 @@ host-suffix, yt.be, proxy
 host-suffix, ytimg.com, proxy
 
 # Apple Region-Locked Services (unavailable in mainland China, need proxy)
-host-suffix, tv.apple.com, proxy
 host-suffix, apple.news, proxy
 host-suffix, news.apple.com, proxy
+host-suffix, tv.apple.com, proxy
 
 # Cloudflare
 host-suffix, cf-ipfs.com, proxy
@@ -747,6 +747,7 @@ host-suffix, continue.dev, proxy
 host-suffix, convex.dev, proxy
 host-suffix, crates.io, proxy
 host-suffix, datadoghq.com, proxy
+host-suffix, dedirock.com, proxy
 host-suffix, deno.com, proxy
 host-suffix, deno.land, proxy
 host-suffix, digitalocean.com, proxy
@@ -773,8 +774,6 @@ host-suffix, gitkraken.com, proxy
 host-suffix, gitlab.com, proxy
 host-suffix, gitlab.io, proxy
 host-suffix, gitpod.io, proxy
-host-suffix, glitch.com, proxy
-host-suffix, glitch.me, proxy
 host-suffix, go.dev, proxy
 host-suffix, golang.org, proxy
 host-suffix, gradle.org, proxy
@@ -822,6 +821,7 @@ host-suffix, pub.dev, proxy
 host-suffix, pypi.org, proxy
 host-suffix, pythonhosted.org, proxy
 host-suffix, quay.io, proxy
+host-suffix, racknerd.com, proxy
 host-suffix, radix-ui.com, proxy
 host-suffix, railway.app, proxy
 host-suffix, raycast.com, proxy
@@ -881,6 +881,7 @@ host-suffix, dmcdn.net, proxy
 host-suffix, donmai.us, proxy
 host-suffix, fanart.tv, proxy
 host-suffix, fanbox.cc, proxy
+host-suffix, fantia.jp, proxy
 host-suffix, gelbooru.com, proxy
 host-suffix, imdb.com, proxy
 host-suffix, imgur.com, proxy
@@ -894,6 +895,7 @@ host-suffix, myanimelist.net, proxy
 host-suffix, nyaa.net, proxy
 host-suffix, nyaa.si, proxy
 host-suffix, odysee.com, proxy
+host-suffix, olevod.com, proxy
 host-suffix, opensubtitles.com, proxy
 host-suffix, opensubtitles.org, proxy
 host-suffix, pixiv.me, proxy
@@ -903,7 +905,6 @@ host-suffix, pximg.net, proxy
 host-suffix, rottentomatoes.com, proxy
 host-suffix, rumble.com, proxy
 host-suffix, subhd.me, proxy
-host-suffix, subscene.com, proxy
 host-suffix, syosetu.com, proxy
 host-suffix, themoviedb.org, proxy
 host-suffix, thetvdb.com, proxy
@@ -928,7 +929,6 @@ host-suffix, coinmarketcap.com, proxy
 host-suffix, cointelegraph.com, proxy
 host-suffix, dexscreener.com, proxy
 host-suffix, dextools.io, proxy
-host-suffix, dupay.one, proxy
 host-suffix, ebay.com, proxy
 host-suffix, ebayimg.com, proxy
 host-suffix, etherscan.io, proxy
@@ -947,6 +947,8 @@ host-suffix, oklink.com, proxy
 host-suffix, okx.com, proxy
 host-suffix, onekey.so, proxy
 host-suffix, paddle.com, proxy
+host-suffix, paypal.com, proxy
+host-suffix, paypalobjects.com, proxy
 host-suffix, phantom.app, proxy
 host-suffix, polar.sh, proxy
 host-suffix, pump.fun, proxy
@@ -961,6 +963,7 @@ host-suffix, stripe.network, proxy
 host-suffix, tradingview.com, proxy
 host-suffix, tronscan.org, proxy
 host-suffix, uniswap.org, proxy
+host-suffix, wise.com, proxy
 
 # Google
 host-suffix, 1e100.net, proxy
@@ -973,7 +976,6 @@ host-suffix, firebase.com, proxy
 host-suffix, firebaseio.com, proxy
 host-suffix, g.co, proxy
 host-suffix, gmail.com, proxy
-host-suffix, goo.gl, proxy
 host-suffix, google.co.jp, proxy
 host-suffix, google.co.uk, proxy
 host-suffix, google.com, proxy
@@ -1019,7 +1021,6 @@ host-suffix, cdn77.net, proxy
 host-suffix, cloudfront.net, proxy
 host-suffix, crisp.chat, proxy
 host-suffix, cutt.ly, proxy
-host-suffix, deepl.com, proxy
 host-suffix, dnsleaktest.com, proxy
 host-suffix, edgecastcdn.net, proxy
 host-suffix, fastly.net, proxy
@@ -1044,12 +1045,9 @@ host-suffix, is.gd, proxy
 host-suffix, jsdelivr.net, proxy
 host-suffix, link.com, proxy
 host-suffix, namesilo.com, proxy
-host-suffix, nsloon.com, proxy
 host-suffix, nxtrace.org, proxy
 host-suffix, ow.ly, proxy
 host-suffix, pastebin.com, proxy
-host-suffix, paypal.com, proxy
-host-suffix, paypalobjects.com, proxy
 host-suffix, pixeldrain.com, proxy
 host-suffix, porkbun.com, proxy
 host-suffix, rebrand.ly, proxy
@@ -1058,7 +1056,7 @@ host-suffix, rentry.co, proxy
 host-suffix, rentry.org, proxy
 host-suffix, rsshub.app, proxy
 host-suffix, sentry-cdn.com, proxy
-host-suffix, speedtest.net, proxy
+host-suffix, spaceship.com, proxy
 host-suffix, statically.io, proxy
 host-suffix, stripecdn.com, proxy
 host-suffix, surge.run, proxy
@@ -1067,14 +1065,9 @@ host-suffix, typekit.net, proxy
 host-suffix, unpkg.com, proxy
 host-suffix, unsplash.com, proxy
 host-suffix, whatismyipaddress.com, proxy
-host-suffix, wise.com, proxy
 
 # Mozilla
 host-suffix, bugzilla.org, proxy
-host-suffix, firefox.com, proxy
-host-suffix, firefox.com.cn, proxy
-host-suffix, firefoxusercontent.com, proxy
-host-suffix, getpocket.com, proxy
 host-keyword, firefox, proxy
 host-suffix, moz.dev, proxy
 host-suffix, mozaws.net, proxy
@@ -1088,7 +1081,6 @@ host-suffix, mozillavpn.com, proxy
 host-suffix, mozillians.org, proxy
 host-suffix, mozphab.dev, proxy
 host-suffix, mzl.la, proxy
-host-suffix, pocket.com, proxy
 host-suffix, thunderbird.net, proxy
 
 # News
@@ -1101,8 +1093,6 @@ host-suffix, annas-archive.se, proxy
 host-suffix, apnews.com, proxy
 host-suffix, arstechnica.com, proxy
 host-suffix, arxiv.org, proxy
-host-suffix, bbc.com, proxy
-host-suffix, bbci.co.uk, proxy
 host-suffix, bloomberg.com, proxy
 host-suffix, cfr.org, proxy
 host-suffix, chinatimes.com, proxy
@@ -1112,7 +1102,6 @@ host-suffix, cnn.com, proxy
 host-suffix, dw-world.de, proxy
 host-suffix, dw.com, proxy
 host-suffix, dw.de, proxy
-host-suffix, dwnews.net, proxy
 host-suffix, economist.com, proxy
 host-suffix, engadget.com, proxy
 host-suffix, forbes.com, proxy
@@ -1192,13 +1181,13 @@ host-suffix, canva.com, proxy
 host-suffix, clickup.com, proxy
 host-suffix, coda.io, proxy
 host-suffix, craft.do, proxy
+host-suffix, deepl.com, proxy
 host-suffix, dropbox.com, proxy
 host-suffix, dropboxapi.com, proxy
 host-suffix, dropboxstatic.com, proxy
 host-suffix, dropboxusercontent.com, proxy
 host-suffix, evernote.com, proxy
 host-suffix, excalidraw.com, proxy
-host-suffix, fantia.jp, proxy
 host-suffix, feedly.com, proxy
 host-suffix, feedly.net, proxy
 host-suffix, feedlycdn.com, proxy
@@ -1246,6 +1235,21 @@ host-suffix, whimsical.com, proxy
 host-suffix, zoom.com, proxy
 host-suffix, zoom.us, proxy
 
+# Proxy Tools
+host-suffix, clashverge.dev, proxy
+host-suffix, hysteria.network, proxy
+host-suffix, kelee.one, proxy
+host-suffix, metacubex.one, proxy
+host-suffix, nsloon.app, proxy
+host-suffix, nsloon.com, proxy
+host-suffix, quantumult.app, proxy
+host-suffix, sagernet.org, proxy
+host-suffix, shadowsocks.org, proxy
+host-suffix, sidestore.io, proxy
+host-suffix, sing-box.net, proxy
+host-suffix, v2fly.org, proxy
+host-suffix, v2ray.com, proxy
+
 # Search
 host-suffix, ddg.gg, proxy
 host-suffix, duck.com, proxy
@@ -1271,50 +1275,38 @@ host-suffix, 1passwordservices.com, proxy
 host-suffix, abuseipdb.com, proxy
 host-suffix, adguard-dns.io, proxy
 host-suffix, adguard.com, proxy
-host-suffix, adrules.top, proxy
 host-suffix, bitwarden.com, proxy
 host-suffix, bitwarden.net, proxy
 host-suffix, brave-software.com, proxy
 host-suffix, brave.com, proxy
 host-suffix, censys.io, proxy
-host-suffix, clashverge.dev, proxy
 host-suffix, cock.li, proxy
 host-suffix, controld.com, proxy
 host-suffix, dashlane.com, proxy
 host-suffix, ente.io, proxy
 host-suffix, expressvpn.com, proxy
 host-suffix, haveibeenpwned.com, proxy
-host-suffix, hysteria.network, proxy
 host-suffix, keepassxc.org, proxy
 host-suffix, lastpass.com, proxy
 host-suffix, mailbox.org, proxy
-host-suffix, metacubex.one, proxy
 host-suffix, mullvad.net, proxy
 host-suffix, netbird.io, proxy
 host-suffix, nextdns.io, proxy
 host-suffix, nordvpn.com, proxy
-host-suffix, nsloon.app, proxy
 host-suffix, proton.me, proxy
 host-suffix, protonmail.com, proxy
 host-suffix, protonstatus.com, proxy
 host-suffix, protonvpn.com, proxy
 host-suffix, quad9.net, proxy
-host-suffix, quantumult.app, proxy
-host-suffix, racknerd.com, proxy
 host-suffix, riseup.net, proxy
-host-suffix, sagernet.org, proxy
-host-suffix, shadowsocks.org, proxy
 host-suffix, shodan.io, proxy
 host-suffix, simplelogin.io, proxy
-host-suffix, sing-box.net, proxy
 host-suffix, surfshark.com, proxy
 host-suffix, tailscale.com, proxy
 host-suffix, torproject.org, proxy
 host-suffix, tuta.com, proxy
 host-suffix, tutanota.com, proxy
 host-suffix, urlscan.io, proxy
-host-suffix, v2fly.org, proxy
-host-suffix, v2ray.com, proxy
 host-suffix, virustotal.com, proxy
 host-suffix, wireguard.com, proxy
 host-suffix, yubico.com, proxy
@@ -1339,7 +1331,6 @@ host-suffix, joinclubhouse.com, proxy
 host-suffix, kakao.com, proxy
 host-suffix, kakaocdn.net, proxy
 host-suffix, kakaotalk.com, proxy
-host-keyword, blogimg, proxy
 host-keyword, ldblog, proxy
 host-keyword, livedoor, proxy
 host-suffix, line-apps.com, proxy
@@ -1383,23 +1374,18 @@ host-suffix, hitomi.la, proxy
 host-suffix, javbus.com, proxy
 host-suffix, javdb.com, proxy
 host-suffix, javlibrary.com, proxy
-host-suffix, kelee.one, proxy
 host-keyword, missav, proxy
 host-keyword, thepiratebay, proxy
 host-suffix, nhentai.net, proxy
-host-suffix, olevod.com, proxy
 host-suffix, onlyfans.com, proxy
 host-suffix, phncdn.com, proxy
 host-suffix, phprcdn.com, proxy
 host-suffix, pornhub.com, proxy
 host-suffix, pornhubpremium.com, proxy
-host-suffix, spaceship.com, proxy
 host-suffix, surrit.com, proxy
 host-suffix, t66y.com, proxy
 host-suffix, xnxx.com, proxy
 host-suffix, xvideos.com, proxy
-host-suffix, sidestore.io, proxy
-host-suffix, dedirock.com, proxy
 
 
 # Microsoft - General
@@ -1412,6 +1398,8 @@ ip-cidr, 149.154.172.0/22, proxy
 
 # Streaming - General
 host-suffix, bbc.co.uk, proxy
+host-suffix, bbc.com, proxy
+host-suffix, bbci.co.uk, proxy
 host-suffix, bbcmedia.co.uk, proxy
 host-suffix, bbc.in, proxy
 host-suffix, bbcfmt.s.llnwi.net, proxy
