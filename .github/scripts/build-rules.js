@@ -222,8 +222,8 @@ function parseRuleLine(rawLine) {
   }
 
   // 4. IPv6 CIDR
-  if (/^(IP-CIDR6,|ip-cidr6,)/i.test(line) || (/^([0-9a-fA-F:]+)\/\d+$/.test(line) && line.includes(':'))) {
-    const val = line.replace(/^(IP-CIDR6,|ip-cidr6,)/i, '')
+  if (/^(IP-CIDR6,|ip-cidr6,|ip6-cidr,)/i.test(line) || (/^([0-9a-fA-F:]+)\/\d+$/.test(line) && line.includes(':'))) {
+    const val = line.replace(/^(IP-CIDR6,|ip-cidr6,|ip6-cidr,)/i, '')
       .replace(/,\s*no-resolve/i, '')
       .replace(/,\s*(proxy|direct)$/i, '').trim();
     return { type: 'IP-CIDR6', val };
@@ -342,7 +342,7 @@ function compileTarget(targetKey, targets) {
           break;
         case 'IP-CIDR6':
           loonLines.push(`IP-CIDR6,${item.val},no-resolve`);
-          qxLines.push(`ip-cidr6, ${item.val}, ${target.policy}`);
+          qxLines.push(`ip6-cidr, ${item.val}, ${target.policy}`);
           mihomoLines.push(`  - IP-CIDR6,${item.val}`);
           txtVal = `IP-CIDR6,${item.val}`;
           break;
@@ -463,7 +463,7 @@ function compileTarget(targetKey, targets) {
             break;
           case 'IP-CIDR6':
             loonLines.push(`IP-CIDR6,${item.val},no-resolve`);
-            qxLines.push(`ip-cidr6, ${item.val}, ${target.policy}`);
+            qxLines.push(`ip6-cidr, ${item.val}, ${target.policy}`);
             mihomoLines.push(`  - IP-CIDR6,${item.val}`);
             txtVal = `IP-CIDR6,${item.val}`;
             break;
@@ -513,7 +513,7 @@ function compileTarget(targetKey, targets) {
               break;
             case 'IP-CIDR6':
               loonLines.push(`IP-CIDR6,${item.val},no-resolve`);
-              qxLines.push(`ip-cidr6, ${item.val}, ${target.policy}`);
+              qxLines.push(`ip6-cidr, ${item.val}, ${target.policy}`);
               mihomoLines.push(`  - IP-CIDR6,${item.val}`);
               break;
           }

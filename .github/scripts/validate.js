@@ -136,8 +136,8 @@ if (fs.existsSync(loonDir)) {
 console.log('\n--- 3. 验证 Quantumult X 片段与规则 (quanX/) ---');
 const qxDir = path.join(root, 'quanX');
 const validRuleTypesQX = new Set([
-  'HOST', 'HOST-SUFFIX', 'HOST-KEYWORD', 'HOST-WILDCARD', 'IP-CIDR', 'IP-CIDR6', 'IP6-CIDR',
-  'GEOIP', 'USER-AGENT', 'FINAL'
+  'HOST', 'HOST-SUFFIX', 'HOST-KEYWORD', 'HOST-WILDCARD', 'IP-CIDR', 'IP6-CIDR',
+  'GEOIP', 'IP-ASN', 'USER-AGENT', 'FINAL'
 ]);
 
 if (fs.existsSync(qxDir)) {
@@ -180,8 +180,14 @@ if (fs.existsSync(qxDir)) {
         if (!validRuleTypesQX.has(type)) {
           logFail(`${relFile} (第 ${lineIdx} 行): 非法或不支持的 QX 分流规则类型 [${type}]`);
           fileValid = false;
-        } else if (type !== 'FINAL' && parts.length < 3) {
-          logFail(`${relFile} (第 ${lineIdx} 行): QX 分流规则缺少策略字段，必须形如 [${type}, target, policy]`);
+        } else if (type !== 'FINAL' && parts.length !== 3) {
+          logFail(`${relFile} (第 ${lineIdx} 行): QX 分流规则字段数异常 (${parts.length})，必须形如 [${type}, target, policy]`);
+          fileValid = false;
+        } else if (type === 'IP-CIDR' && !/^\d{1,3}(\.\d{1,3}){3}\/\d{1,2}$/.test(parts[1] || '')) {
+          logFail(`${relFile} (第 ${lineIdx} 行): ip-cidr 必须是有效 IPv4 CIDR [${rawLine.trim()}]`);
+          fileValid = false;
+        } else if (type === 'IP6-CIDR' && (!parts[1] || !parts[1].includes(':') || !/^[0-9a-fA-F:]+\/\d{1,3}$/.test(parts[1]))) {
+          logFail(`${relFile} (第 ${lineIdx} 行): ip6-cidr 必须是有效 IPv6 CIDR [${rawLine.trim()}]`);
           fileValid = false;
         } else if (type === 'HOST-SUFFIX' && parts[1] && !parts[1].includes('.')) {
           logFail(`${relFile} (第 ${lineIdx} 行): host-suffix 规则缺少点号，必须是有效域名后缀 [${rawLine.trim()}]`);
