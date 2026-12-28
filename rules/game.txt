@@ -19,6 +19,7 @@ ubisoft.com
 unrealengine.com
 uplay.com
 vrchat.com
+tryazgaming.com
 
 # Nintendo
 nintendo-europe.com
