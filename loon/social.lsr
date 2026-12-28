@@ -113,7 +113,6 @@ IP-CIDR6,2001:67c:4e8::/48,no-resolve
 DOMAIN-KEYWORD,tiktok
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,ibytedtos.com
-DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokcdn.com
 DOMAIN-SUFFIX,tiktokv.com
@@ -140,5 +139,6 @@ DOMAIN-SUFFIX,twitterstat.us
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 
 # General
+DOMAIN-SUFFIX,musical.ly
 IP-CIDR,149.154.164.0/22,no-resolve
 IP-CIDR,149.154.172.0/22,no-resolve

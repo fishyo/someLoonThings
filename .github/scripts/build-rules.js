@@ -240,10 +240,56 @@ function parseRuleLine(rawLine) {
   return { type: 'DOMAIN-SUFFIX', val };
 }
 
+function isCoveredByParentSuffix(domainVal, suffixSet) {
+  const lower = domainVal.toLowerCase();
+  const parts = lower.split('.');
+  for (let i = 1; i < parts.length - 1; i++) {
+    const parent = parts.slice(i).join('.');
+    if (parent !== lower && suffixSet.has(parent)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 // Compile a single target
 function compileTarget(targetKey, targets) {
   const target = targets[targetKey];
   if (!target) return;
+
+  const isAggregatedMaster = target.sources.length > 1 || Boolean(target.outputs.txt);
+  const aggregatedSuffixes = new Set();
+  if (isAggregatedMaster) {
+    for (const srcFileName of target.sources) {
+      const srcPath = path.join(RULES_DIR, srcFileName);
+      if (!fs.existsSync(srcPath)) continue;
+      for (const rawLine of fs.readFileSync(srcPath, 'utf8').split(/\r?\n/)) {
+        const item = parseRuleLine(rawLine);
+        if (item.type === 'DOMAIN-SUFFIX') {
+          aggregatedSuffixes.add(item.val.toLowerCase());
+        }
+      }
+    }
+    if (target.outputs.txt && fs.existsSync(target.outputs.txt)) {
+      for (const rawLine of fs.readFileSync(target.outputs.txt, 'utf8').split(/\r?\n/)) {
+        const item = parseRuleLine(rawLine);
+        if (item.type === 'DOMAIN-SUFFIX') {
+          aggregatedSuffixes.add(item.val.toLowerCase());
+        }
+      }
+    }
+    if (targetKey === 'proxy') {
+      for (const t of Object.values(targets)) {
+        if (t.localRules && t.policy === 'proxy') {
+          for (const item of t.localRules) {
+            if (item.type === 'DOMAIN-SUFFIX') {
+              aggregatedSuffixes.add(item.val.toLowerCase());
+            }
+          }
+        }
+      }
+    }
+  }
 
   const loonLines = [
     `# Title: ${target.title}`,
@@ -311,6 +357,13 @@ function compileTarget(targetKey, targets) {
 
       const ruleKey = `${item.type}:${item.val.toLowerCase()}`;
       if (seenRules.has(ruleKey)) continue;
+      if (
+        isAggregatedMaster &&
+        (item.type === 'DOMAIN-SUFFIX' || item.type === 'DOMAIN') &&
+        isCoveredByParentSuffix(item.val, aggregatedSuffixes)
+      ) {
+        continue;
+      }
       seenRules.add(ruleKey);
       prevWasEmpty = false;
 
@@ -430,6 +483,13 @@ function compileTarget(targetKey, targets) {
 
         const ruleKey = `${item.type}:${item.val.toLowerCase()}`;
         if (seenRules.has(ruleKey)) continue;
+        if (
+          isAggregatedMaster &&
+          (item.type === 'DOMAIN-SUFFIX' || item.type === 'DOMAIN') &&
+          isCoveredByParentSuffix(item.val, aggregatedSuffixes)
+        ) {
+          continue;
+        }
         seenRules.add(ruleKey);
         prevWasEmpty = false;
 
@@ -488,6 +548,13 @@ function compileTarget(targetKey, targets) {
         for (const item of t.localRules) {
           const ruleKey = `${item.type}:${item.val.toLowerCase()}`;
           if (seenRules.has(ruleKey)) continue;
+          if (
+            isAggregatedMaster &&
+            (item.type === 'DOMAIN-SUFFIX' || item.type === 'DOMAIN') &&
+            isCoveredByParentSuffix(item.val, aggregatedSuffixes)
+          ) {
+            continue;
+          }
           seenRules.add(ruleKey);
 
           switch (item.type) {

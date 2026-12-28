@@ -10,45 +10,20 @@ host-suffix, claudeusercontent.com, proxy
 
 # Copilot
 host-suffix, copilot.microsoft.com, proxy
-host, edgeservices.bing.com, proxy
 host-suffix, githubcopilot.com, proxy
-host-suffix, sydney.bing.com, proxy
 
 # Gemini
 host-suffix, ai.google.dev, proxy
-host-suffix, aistudio.google.com, proxy
 host-suffix, antigravity.google, proxy
-host-suffix, bard.google.com, proxy
 host-suffix, deepmind.com, proxy
 host-suffix, deepmind.google, proxy
 host-suffix, gemini.google, proxy
-host-suffix, gemini.google.com, proxy
 host-suffix, generativeai.google, proxy
-host-suffix, generativeai.google.com, proxy
-host-suffix, makersuite.google.com, proxy
 host-suffix, notebooklm.google, proxy
-host-suffix, notebooklm.google.com, proxy
 
 # APIs
-host-suffix, aicode.googleapis.com, proxy
-host-suffix, aida.googleapis.com, proxy
-host-suffix, aiplatform.googleapis.com, proxy
-host-suffix, alkalimakersuite-pa.googleapis.com, proxy
-host-suffix, cloudaicompanion.googleapis.com, proxy
-host-suffix, cloudcode-pa.googleapis.com, proxy
-host-suffix, daily-cloudcode-pa.googleapis.com, proxy
-host-suffix, geller-pa.googleapis.com, proxy
-host-suffix, generativelanguage.googleapis.com, proxy
-host-suffix, odin-pa.googleapis.com, proxy
-host-suffix, proactivebackend-pa.googleapis.com, proxy
-host-suffix, robinfrontend-pa.googleapis.com, proxy
 
 # Endpoints
-host, alkali-pa.clients6.google.com, proxy
-host, alkalicore-pa.clients6.google.com, proxy
-host, geminiweb-pa.clients6.google.com, proxy
-host, signaler-pa.clients6.google.com, proxy
-host, waa-pa.clients6.google.com, proxy
 
 # Grok
 host-suffix, grok.com, proxy
@@ -111,9 +86,7 @@ host-suffix, featuregates.org, proxy
 host-suffix, oaistatic.com, proxy
 host-suffix, oaiusercontent.com, proxy
 host-suffix, openai.com, proxy
-host-suffix, openaiapi-site.azureedge.net, proxy
 host-suffix, openaicom.imgix.net, proxy
-host-suffix, openaicomproductionae4b.blob.core.windows.net, proxy
 host-suffix, searchgpt.com, proxy
 host-suffix, sora.com, proxy
 host-suffix, statsigapi.net, proxy
@@ -233,7 +206,6 @@ host-suffix, xboxlive.com, proxy
 
 # GitHub
 host-keyword, github, proxy
-host-suffix, atom.io, proxy
 host-suffix, dependabot.com, proxy
 host-suffix, ghcr.io, proxy
 host-suffix, git.io, proxy
@@ -310,6 +282,8 @@ host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, vsassets.io, proxy
+host-suffix, vscode-cdn.net, proxy
+host-suffix, vscode-unpkg.net, proxy
 host-suffix, windows.com, proxy
 host-suffix, windows.net, proxy
 host-suffix, windowsazure.com, proxy
@@ -327,14 +301,9 @@ host-suffix, livefilestore.com, proxy
 host-suffix, microsoftpersonalcontent.com, proxy
 host-suffix, oneclient.sfx.ms, proxy
 host-suffix, onedrive.com, proxy
-host-suffix, onedrive.live.com, proxy
-host-suffix, photos.live.com, proxy
 host-suffix, sharepoint.com, proxy
 host-suffix, sharepointonline.com, proxy
-host-suffix, skydrive.wns.windows.com, proxy
 host-suffix, spoprod-a.akamaihd.net, proxy
-host-suffix, storage.live.com, proxy
-host-suffix, storage.msn.com, proxy
 
 # Discord
 host-keyword, discord, proxy
@@ -448,7 +417,6 @@ ip6-cidr, 2001:67c:4e8::/48, proxy
 host-keyword, tiktok, proxy
 host-suffix, byteoversea.com, proxy
 host-suffix, ibytedtos.com, proxy
-host-suffix, musical.ly, proxy
 host-suffix, tiktok.com, proxy
 host-suffix, tiktokcdn.com, proxy
 host-suffix, tiktokv.com, proxy
@@ -490,6 +458,9 @@ host-suffix, hayabusa.io, proxy
 host-suffix, hayabusa.media, proxy
 host-suffix, winticket.jp, proxy
 
+# Apple TV+
+host-suffix, tv.apple.com, proxy
+
 # Bahamut
 host-suffix, bahamut.akamaized.net, proxy
 host-suffix, bahamut.com.tw, proxy
@@ -507,8 +478,6 @@ host-suffix, crunchyrollsvc.com, proxy
 host-suffix, vrv.co, proxy
 
 # DAZN
-host-suffix, d151aohkq4wheq.cloudfront.net, proxy
-host-suffix, d1sgwhnao7452x.cloudfront.net, proxy
 host-suffix, dazn-api.com, proxy
 host-suffix, dazn.com, proxy
 host-suffix, dazndn.com, proxy
@@ -596,7 +565,6 @@ host-suffix, peacocktv.com, proxy
 host-suffix, aiv-cdn.net, proxy
 host-suffix, aiv-delivery.net, proxy
 host-suffix, amazonvideo.com, proxy
-host-suffix, atv-ps.amazon.com, proxy
 host-suffix, media-amazon.com, proxy
 host-suffix, prime-video.com, proxy
 host-suffix, primevideo.com, proxy
@@ -618,7 +586,6 @@ host-suffix, qobuz.com, proxy
 host-suffix, shazam.com, proxy
 host-suffix, sndcdn.com, proxy
 host-suffix, soundcloud.com, proxy
-host-suffix, tidal-cms.s3.amazonaws.com, proxy
 host-suffix, tidal.com, proxy
 host-suffix, tidalhifi.com, proxy
 host-suffix, tunein.com, proxy
@@ -679,14 +646,11 @@ host-suffix, spotifystatus.com, proxy
 # YouTube
 host-suffix, ggpht.com, proxy
 host-suffix, googlevideo.com, proxy
-host-suffix, jnn-pa.googleapis.com, proxy
 host-keyword, youtube, proxy
 host-suffix, withyoutube.com, proxy
 host-suffix, youtu.be, proxy
 host-suffix, youtube-nocookie.com, proxy
 host-suffix, youtube.com, proxy
-host-suffix, youtubeembeddedplayer.googleapis.com, proxy
-host-suffix, youtubei.googleapis.com, proxy
 host-suffix, youtubego.com, proxy
 host-suffix, youtubekids.com, proxy
 host-suffix, yt.be, proxy
@@ -695,7 +659,6 @@ host-suffix, ytimg.com, proxy
 # Apple Region-Locked Services (unavailable in mainland China, need proxy)
 host-suffix, apple.news, proxy
 host-suffix, news.apple.com, proxy
-host-suffix, tv.apple.com, proxy
 
 # Cloudflare
 host-suffix, cf-ipfs.com, proxy
@@ -858,8 +821,6 @@ host-suffix, typora.io, proxy
 host-suffix, upstash.com, proxy
 host-suffix, vercel.app, proxy
 host-suffix, vercel.com, proxy
-host-suffix, vscode-cdn.net, proxy
-host-suffix, vscode-unpkg.net, proxy
 host-suffix, vultr.com, proxy
 host-suffix, warp.dev, proxy
 host-suffix, yarnpkg.com, proxy
@@ -905,6 +866,7 @@ host-suffix, pximg.net, proxy
 host-suffix, rottentomatoes.com, proxy
 host-suffix, rumble.com, proxy
 host-suffix, subhd.me, proxy
+host-suffix, subhd.tv, proxy
 host-suffix, syosetu.com, proxy
 host-suffix, themoviedb.org, proxy
 host-suffix, thetvdb.com, proxy
@@ -991,6 +953,7 @@ host-suffix, googleusercontent.com, proxy
 host-suffix, gstatic.com, proxy
 host-suffix, gvt1.com, proxy
 host-suffix, gvt2.com, proxy
+host-suffix, gvt3.com, proxy
 host-suffix, run.app, proxy
 host-suffix, withgoogle.com, proxy
 
@@ -1149,6 +1112,7 @@ host-suffix, theinitium.com, proxy
 host-suffix, thetimes.co.uk, proxy
 host-suffix, theverge.com, proxy
 host-suffix, time.com, proxy
+host-suffix, tvdownloaddw-a.akamaihd.net, proxy
 host-suffix, twreporter.org, proxy
 host-suffix, udn.com, proxy
 host-suffix, voachinese.com, proxy
@@ -1388,11 +1352,13 @@ host-suffix, xnxx.com, proxy
 host-suffix, xvideos.com, proxy
 
 
+# Ai - General
+
 # Microsoft - General
-host-suffix, officeapps.live.com, proxy
-host-suffix, sydneystorageextension.blob.core.windows.net, proxy
+host-suffix, atom.io, proxy
 
 # Social - General
+host-suffix, musical.ly, proxy
 ip-cidr, 149.154.164.0/22, proxy
 ip-cidr, 149.154.172.0/22, proxy
 

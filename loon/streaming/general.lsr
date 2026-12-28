@@ -19,6 +19,9 @@ DOMAIN-SUFFIX,hayabusa.io
 DOMAIN-SUFFIX,hayabusa.media
 DOMAIN-SUFFIX,winticket.jp
 
+# Apple TV+
+DOMAIN-SUFFIX,tv.apple.com
+
 # Bahamut
 DOMAIN-SUFFIX,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw

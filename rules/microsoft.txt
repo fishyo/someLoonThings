@@ -1,6 +1,5 @@
 # GitHub
 github
-atom.io
 dependabot.com
 ghcr.io
 git.io
@@ -77,6 +76,8 @@ skype.com
 skypeassets.com
 visualstudio.com
 vsassets.io
+vscode-cdn.net
+vscode-unpkg.net
 windows.com
 windows.net
 windowsazure.com
@@ -94,16 +95,10 @@ livefilestore.com
 microsoftpersonalcontent.com
 oneclient.sfx.ms
 onedrive.com
-onedrive.live.com
-photos.live.com
 sharepoint.com
 sharepointonline.com
-skydrive.wns.windows.com
 spoprod-a.akamaihd.net
-storage.live.com
-storage.msn.com
 
 # General
+atom.io
 githubcopilot.com
-officeapps.live.com
-sydneystorageextension.blob.core.windows.net

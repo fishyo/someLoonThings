@@ -16,6 +16,9 @@ hayabusa.io
 hayabusa.media
 winticket.jp
 
+# Apple TV+
+tv.apple.com
+
 # Bahamut
 bahamut.akamaized.net
 bahamut.com.tw

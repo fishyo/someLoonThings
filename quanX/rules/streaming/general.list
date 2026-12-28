@@ -19,6 +19,9 @@ host-suffix, hayabusa.io, proxy
 host-suffix, hayabusa.media, proxy
 host-suffix, winticket.jp, proxy
 
+# Apple TV+
+host-suffix, tv.apple.com, proxy
+
 # Bahamut
 host-suffix, bahamut.akamaized.net, proxy
 host-suffix, bahamut.com.tw, proxy

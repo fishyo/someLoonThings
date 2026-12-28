@@ -51,6 +51,8 @@ host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, vsassets.io, proxy
+host-suffix, vscode-cdn.net, proxy
+host-suffix, vscode-unpkg.net, proxy
 host-suffix, windows.com, proxy
 host-suffix, windows.net, proxy
 host-suffix, windowsazure.com, proxy

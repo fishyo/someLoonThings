@@ -18,14 +18,12 @@ host-suffix, sydney.bing.com, proxy
 host-suffix, ai.google.dev, proxy
 host-suffix, aistudio.google.com, proxy
 host-suffix, antigravity.google, proxy
-host-suffix, bard.google.com, proxy
 host-suffix, deepmind.com, proxy
 host-suffix, deepmind.google, proxy
 host-suffix, gemini.google, proxy
 host-suffix, gemini.google.com, proxy
 host-suffix, generativeai.google, proxy
 host-suffix, generativeai.google.com, proxy
-host-suffix, makersuite.google.com, proxy
 host-suffix, notebooklm.google, proxy
 host-suffix, notebooklm.google.com, proxy
 
@@ -166,3 +164,7 @@ host-suffix, composio.dev, proxy
 host-suffix, metaaivm.com, proxy
 host-suffix, pibot.space, proxy
 host-suffix, agentes.chat, proxy
+
+# General
+host-suffix, bard.google.com, proxy
+host-suffix, makersuite.google.com, proxy

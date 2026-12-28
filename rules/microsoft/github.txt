@@ -1,6 +1,5 @@
 # GitHub
 keyword: github
-atom.io
 dependabot.com
 ghcr.io
 git.io

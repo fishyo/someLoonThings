@@ -3,7 +3,6 @@
 
 # GitHub
 host-keyword, github, proxy
-host-suffix, atom.io, proxy
 host-suffix, dependabot.com, proxy
 host-suffix, ghcr.io, proxy
 host-suffix, git.io, proxy
@@ -80,6 +79,8 @@ host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, vsassets.io, proxy
+host-suffix, vscode-cdn.net, proxy
+host-suffix, vscode-unpkg.net, proxy
 host-suffix, windows.com, proxy
 host-suffix, windows.net, proxy
 host-suffix, windowsazure.com, proxy
@@ -97,16 +98,10 @@ host-suffix, livefilestore.com, proxy
 host-suffix, microsoftpersonalcontent.com, proxy
 host-suffix, oneclient.sfx.ms, proxy
 host-suffix, onedrive.com, proxy
-host-suffix, onedrive.live.com, proxy
-host-suffix, photos.live.com, proxy
 host-suffix, sharepoint.com, proxy
 host-suffix, sharepointonline.com, proxy
-host-suffix, skydrive.wns.windows.com, proxy
 host-suffix, spoprod-a.akamaihd.net, proxy
-host-suffix, storage.live.com, proxy
-host-suffix, storage.msn.com, proxy
 
 # General
+host-suffix, atom.io, proxy
 host-suffix, githubcopilot.com, proxy
-host-suffix, officeapps.live.com, proxy
-host-suffix, sydneystorageextension.blob.core.windows.net, proxy

@@ -110,7 +110,6 @@ IP-CIDR6,2001:67c:4e8::/48
 tiktok
 byteoversea.com
 ibytedtos.com
-musical.ly
 tiktok.com
 tiktokcdn.com
 tiktokv.com
@@ -137,5 +136,6 @@ twitterstat.us
 cms-twdigitalassets.com
 
 # General
+musical.ly
 cidr: 149.154.164.0/22
 cidr: 149.154.172.0/22

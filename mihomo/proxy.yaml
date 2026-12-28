@@ -11,45 +11,20 @@ payload:
 
   # Copilot
   - DOMAIN-SUFFIX,copilot.microsoft.com
-  - DOMAIN,edgeservices.bing.com
   - DOMAIN-SUFFIX,githubcopilot.com
-  - DOMAIN-SUFFIX,sydney.bing.com
 
   # Gemini
   - DOMAIN-SUFFIX,ai.google.dev
-  - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,antigravity.google
-  - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,gemini.google
-  - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativeai.google
-  - DOMAIN-SUFFIX,generativeai.google.com
-  - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,notebooklm.google
-  - DOMAIN-SUFFIX,notebooklm.google.com
 
   # APIs
-  - DOMAIN-SUFFIX,aicode.googleapis.com
-  - DOMAIN-SUFFIX,aida.googleapis.com
-  - DOMAIN-SUFFIX,aiplatform.googleapis.com
-  - DOMAIN-SUFFIX,alkalimakersuite-pa.googleapis.com
-  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
-  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
-  - DOMAIN-SUFFIX,geller-pa.googleapis.com
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
-  - DOMAIN-SUFFIX,odin-pa.googleapis.com
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 
   # Endpoints
-  - DOMAIN,alkali-pa.clients6.google.com
-  - DOMAIN,alkalicore-pa.clients6.google.com
-  - DOMAIN,geminiweb-pa.clients6.google.com
-  - DOMAIN,signaler-pa.clients6.google.com
-  - DOMAIN,waa-pa.clients6.google.com
 
   # Grok
   - DOMAIN-SUFFIX,grok.com
@@ -112,9 +87,7 @@ payload:
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
-  - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,statsigapi.net
@@ -234,7 +207,6 @@ payload:
 
   # GitHub
   - DOMAIN-KEYWORD,github
-  - DOMAIN-SUFFIX,atom.io
   - DOMAIN-SUFFIX,dependabot.com
   - DOMAIN-SUFFIX,ghcr.io
   - DOMAIN-SUFFIX,git.io
@@ -311,6 +283,8 @@ payload:
   - DOMAIN-SUFFIX,skypeassets.com
   - DOMAIN-SUFFIX,visualstudio.com
   - DOMAIN-SUFFIX,vsassets.io
+  - DOMAIN-SUFFIX,vscode-cdn.net
+  - DOMAIN-SUFFIX,vscode-unpkg.net
   - DOMAIN-SUFFIX,windows.com
   - DOMAIN-SUFFIX,windows.net
   - DOMAIN-SUFFIX,windowsazure.com
@@ -328,14 +302,9 @@ payload:
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,oneclient.sfx.ms
   - DOMAIN-SUFFIX,onedrive.com
-  - DOMAIN-SUFFIX,onedrive.live.com
-  - DOMAIN-SUFFIX,photos.live.com
   - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,sharepointonline.com
-  - DOMAIN-SUFFIX,skydrive.wns.windows.com
   - DOMAIN-SUFFIX,spoprod-a.akamaihd.net
-  - DOMAIN-SUFFIX,storage.live.com
-  - DOMAIN-SUFFIX,storage.msn.com
 
   # Discord
   - DOMAIN-KEYWORD,discord
@@ -449,7 +418,6 @@ payload:
   - DOMAIN-KEYWORD,tiktok
   - DOMAIN-SUFFIX,byteoversea.com
   - DOMAIN-SUFFIX,ibytedtos.com
-  - DOMAIN-SUFFIX,musical.ly
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tiktokcdn.com
   - DOMAIN-SUFFIX,tiktokv.com
@@ -491,6 +459,9 @@ payload:
   - DOMAIN-SUFFIX,hayabusa.media
   - DOMAIN-SUFFIX,winticket.jp
 
+  # Apple TV+
+  - DOMAIN-SUFFIX,tv.apple.com
+
   # Bahamut
   - DOMAIN-SUFFIX,bahamut.akamaized.net
   - DOMAIN-SUFFIX,bahamut.com.tw
@@ -508,8 +479,6 @@ payload:
   - DOMAIN-SUFFIX,vrv.co
 
   # DAZN
-  - DOMAIN-SUFFIX,d151aohkq4wheq.cloudfront.net
-  - DOMAIN-SUFFIX,d1sgwhnao7452x.cloudfront.net
   - DOMAIN-SUFFIX,dazn-api.com
   - DOMAIN-SUFFIX,dazn.com
   - DOMAIN-SUFFIX,dazndn.com
@@ -597,7 +566,6 @@ payload:
   - DOMAIN-SUFFIX,aiv-cdn.net
   - DOMAIN-SUFFIX,aiv-delivery.net
   - DOMAIN-SUFFIX,amazonvideo.com
-  - DOMAIN-SUFFIX,atv-ps.amazon.com
   - DOMAIN-SUFFIX,media-amazon.com
   - DOMAIN-SUFFIX,prime-video.com
   - DOMAIN-SUFFIX,primevideo.com
@@ -619,7 +587,6 @@ payload:
   - DOMAIN-SUFFIX,shazam.com
   - DOMAIN-SUFFIX,sndcdn.com
   - DOMAIN-SUFFIX,soundcloud.com
-  - DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
   - DOMAIN-SUFFIX,tidal.com
   - DOMAIN-SUFFIX,tidalhifi.com
   - DOMAIN-SUFFIX,tunein.com
@@ -680,14 +647,11 @@ payload:
   # YouTube
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,jnn-pa.googleapis.com
   - DOMAIN-KEYWORD,youtube
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube.com
-  - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-  - DOMAIN-SUFFIX,youtubei.googleapis.com
   - DOMAIN-SUFFIX,youtubego.com
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,yt.be
@@ -696,7 +660,6 @@ payload:
   # Apple Region-Locked Services (unavailable in mainland China, need proxy)
   - DOMAIN-SUFFIX,apple.news
   - DOMAIN-SUFFIX,news.apple.com
-  - DOMAIN-SUFFIX,tv.apple.com
 
   # Cloudflare
   - DOMAIN-SUFFIX,cf-ipfs.com
@@ -859,8 +822,6 @@ payload:
   - DOMAIN-SUFFIX,upstash.com
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.com
-  - DOMAIN-SUFFIX,vscode-cdn.net
-  - DOMAIN-SUFFIX,vscode-unpkg.net
   - DOMAIN-SUFFIX,vultr.com
   - DOMAIN-SUFFIX,warp.dev
   - DOMAIN-SUFFIX,yarnpkg.com
@@ -906,6 +867,7 @@ payload:
   - DOMAIN-SUFFIX,rottentomatoes.com
   - DOMAIN-SUFFIX,rumble.com
   - DOMAIN-SUFFIX,subhd.me
+  - DOMAIN-SUFFIX,subhd.tv
   - DOMAIN-SUFFIX,syosetu.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thetvdb.com
@@ -992,6 +954,7 @@ payload:
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
   - DOMAIN-SUFFIX,run.app
   - DOMAIN-SUFFIX,withgoogle.com
 
@@ -1150,6 +1113,7 @@ payload:
   - DOMAIN-SUFFIX,thetimes.co.uk
   - DOMAIN-SUFFIX,theverge.com
   - DOMAIN-SUFFIX,time.com
+  - DOMAIN-SUFFIX,tvdownloaddw-a.akamaihd.net
   - DOMAIN-SUFFIX,twreporter.org
   - DOMAIN-SUFFIX,udn.com
   - DOMAIN-SUFFIX,voachinese.com
@@ -1389,11 +1353,13 @@ payload:
   - DOMAIN-SUFFIX,xvideos.com
 
 
+  # Ai - General
+
   # Microsoft - General
-  - DOMAIN-SUFFIX,officeapps.live.com
-  - DOMAIN-SUFFIX,sydneystorageextension.blob.core.windows.net
+  - DOMAIN-SUFFIX,atom.io
 
   # Social - General
+  - DOMAIN-SUFFIX,musical.ly
   - IP-CIDR,149.154.164.0/22
   - IP-CIDR,149.154.172.0/22
 

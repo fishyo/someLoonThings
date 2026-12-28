@@ -3,7 +3,6 @@
 
 # GitHub
 host-keyword, github, proxy
-host-suffix, atom.io, proxy
 host-suffix, dependabot.com, proxy
 host-suffix, ghcr.io, proxy
 host-suffix, git.io, proxy

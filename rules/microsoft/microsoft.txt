@@ -48,6 +48,8 @@ skype.com
 skypeassets.com
 visualstudio.com
 vsassets.io
+vscode-cdn.net
+vscode-unpkg.net
 windows.com
 windows.net
 windowsazure.com

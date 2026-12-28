@@ -15,14 +15,12 @@ sydney.bing.com
 ai.google.dev
 aistudio.google.com
 antigravity.google
-bard.google.com
 deepmind.com
 deepmind.google
 gemini.google
 gemini.google.com
 generativeai.google
 generativeai.google.com
-makersuite.google.com
 notebooklm.google
 notebooklm.google.com
 
@@ -163,3 +161,7 @@ composio.dev
 metaaivm.com
 pibot.space
 agentes.chat
+
+# General
+bard.google.com
+makersuite.google.com

@@ -1,7 +1,6 @@
 # Apple Region-Locked Services (unavailable in mainland China, need proxy)
 apple.news
 news.apple.com
-tv.apple.com
 
 # Cloudflare
 cf-ipfs.com
@@ -164,8 +163,6 @@ typora.io
 upstash.com
 vercel.app
 vercel.com
-vscode-cdn.net
-vscode-unpkg.net
 vultr.com
 warp.dev
 yarnpkg.com
@@ -211,6 +208,7 @@ pximg.net
 rottentomatoes.com
 rumble.com
 subhd.me
+subhd.tv
 syosetu.com
 themoviedb.org
 thetvdb.com
@@ -297,6 +295,7 @@ googleusercontent.com
 gstatic.com
 gvt1.com
 gvt2.com
+gvt3.com
 run.app
 withgoogle.com
 
@@ -455,6 +454,7 @@ theinitium.com
 thetimes.co.uk
 theverge.com
 time.com
+tvdownloaddw-a.akamaihd.net
 twreporter.org
 udn.com
 voachinese.com

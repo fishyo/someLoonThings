@@ -18,14 +18,12 @@ DOMAIN-SUFFIX,sydney.bing.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativeai.google.com
-DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 
@@ -166,3 +164,7 @@ DOMAIN-SUFFIX,composio.dev
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,pibot.space
 DOMAIN-SUFFIX,agentes.chat
+
+# General
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,makersuite.google.com
