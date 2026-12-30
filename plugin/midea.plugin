@@ -1,5 +1,5 @@
 #!name = midea去广告
-#!desc = 无 MitM 纯 HTTP 版：拦截美的美居商城弹窗广告、侧边悬浮广告及广告曝光上报（不影响设备控制与登录）
+#!desc = 拦截美的美居部分广告
 #!author = fishyo
 #!homepage = https://github.com/fishyo/someLoonThings
 #!icon = https://fastly.jsdelivr.net/gh/fishyo/someLoonThings@main/icons/midea.png
