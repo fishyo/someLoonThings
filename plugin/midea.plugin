@@ -1,0 +1,19 @@
+#!name = 美居去广告
+#!desc = 移除美的美居 App 商城弹窗广告、侧边悬浮广告及广告曝光/埋点日志上报（不影响设备控制与登录）
+#!author = fishyo
+#!homepage = https://github.com/fishyo/someLoonThings
+#!date = 2026-12-30
+
+[Rewrite]
+# Mall popup & floating ads (empty JSON keeps data.ads absent so show=false)
+^https?:\/\/(?:mp-ali\.smartmidea\.net|mp-prod\.smartmidea\.net|mcsp\.midea\.com)\/(?:.*)?api\/cms_api\/cc-web\/mcsp\/content\/external\/ad\/toc\/positionPage\/ne\/list\.do(?:\/withToken)? reject-dict
+
+# Mall ad exposure tracking
+^https?:\/\/(?:mp-ali\.smartmidea\.net|mp-prod\.smartmidea\.net|mcsp\.midea\.com)\/(?:.*)?api\/cms_api\/cc-web\/mcsp\/content\/external\/ad\/ne\/exposure\.do(?:\/withToken)? reject-200
+
+# Telemetry & IoT SDK logs
+^https?:\/\/m\.midea\.cn\/log\.gif reject-200
+^https?:\/\/iotsdk\.midea\.com\/service\/2\/(?:app_log|log_settings)\/ reject-200
+
+[MITM]
+hostname = mp-ali.smartmidea.net, mp-prod.smartmidea.net, mcsp.midea.com, m.midea.cn, iotsdk.midea.com
