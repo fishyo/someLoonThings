@@ -3,7 +3,34 @@
 #!author = fishyo
 #!homepage = https://github.com/fishyo/someLoonThings
 #!icon = https://fastly.jsdelivr.net/gh/fishyo/someLoonThings@main/icons/Find_My.png
-#!date = 2026-10-22
+#!date = 2026-12-30
+
+[Rule]
+# Zuoyebang ad & tracking
+DOMAIN,syh.yukeweb.com,REJECT
+DOMAIN,nlogtj.yukeweb.com,REJECT
+
+# JD telemetry
+DOMAIN,mars.jd.com,REJECT
+DOMAIN,perf.m.jd.com,REJECT
+DOMAIN,ex.m.jd.com,REJECT
+DOMAIN,h5speed.m.jd.com,REJECT
+DOMAIN,waapdg.jd.com,REJECT
+DOMAIN,anti-sdk-report.m.jd.com,REJECT
+DOMAIN,cltm.jd.com,REJECT
+DOMAIN,dsap.jd.com,REJECT
+
+# Zhihu telemetry
+DOMAIN,duga.zhihu.com,REJECT
+DOMAIN,apm.zhihu.com,REJECT
+DOMAIN,datahub.zhihu.com,REJECT
+
+# NetEase Dashen telemetry
+DOMAIN,vlogger.cc.163.com,REJECT
+DOMAIN,mmonitor.cc.163.com,REJECT
+DOMAIN,sigma-buriedpoint-a19.proxima.nie.netease.com,REJECT
+DOMAIN,a19.appdump.nie.netease.com,REJECT
+DOMAIN,a19-client-log.s3v2.nie.netease.com,REJECT
 
 [Rewrite]
 # 少数派RSS全文图片
