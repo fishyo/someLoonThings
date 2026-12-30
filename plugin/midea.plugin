@@ -1,4 +1,4 @@
-#!name = 美居去广告
+#!name = midea去广告
 #!desc = 移除美的美居 App 商城弹窗广告、侧边悬浮广告及广告曝光/埋点日志上报（不影响设备控制与登录）
 #!author = fishyo
 #!homepage = https://github.com/fishyo/someLoonThings
